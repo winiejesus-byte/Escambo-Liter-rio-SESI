@@ -1,0 +1,35 @@
+O objetivo é resolver a falta de acesso organizado e acessível à troca de livros, oferecendo uma plataforma centralizada que conecta leitores, facilita a circulação de obras e elimina barreiras como custo e desorganização, promovendo leitura de forma prática e democrática.
+
+O sistema de Escambo Literário Digital é voltado para leitores de todas as idades, estudantes, professores e comunidades que desejam trocar livros de forma acessível e organizada. Ele oferece funcionalidades como cadastro de usuários, catálogo digital de obras, busca e solicitação de trocas, acompanhamento de status, avaliações para segurança, notificações, histórico de trocas e ferramentas para organização de grupos ou clubes 
+
+Integrantes: Benjamim Santana - líder / Ana Victoria Capistrano -  Documentação / Tainá Santos - Design (UI/UX) / Winie De Jesus - Pitch e GitHub / Guilherme Souza - Testes
+
+Líder: coordena a equipe e garante o cumprimento das metas.
+Documentação: registra todas as etapas e informações essenciais do projeto.
+Design UI/UX: cria as interfaces e garante uma experiência intuitiva.
+GitHub: organiza o repositório e controla versões.
+Pitch: apresenta o projeto de forma clara e convincente, destacando sua proposta e importância.
+Testes: verificam se as funcionalidades funcionam corretamente, avaliando navegação, formulários, fluxos e possíveis erros.
+
+As ferramentas utilizadas no projeto foram o Trello, para organizar etapas e acompanhar o progresso das atividades; o GitHub, para versionamento e armazenamento do código; o Figma, para criação das interfaces e protótipos do sistema; e o Google Docs, para produzir e manter a documentação atualizada.
+A divisão de tarefas foi feita conforme as funções de cada integrante, distribuindo as responsabilidades de acordo com suas habilidades e áreas de atuação. Cada membro recebeu atividades específicas no Trello, garantindo organização, clareza e acompanhamento do andamento do projeto por toda a equipe.
+
+Trello e o GitHub já estão concluídos (✅)
+Figma e a documentação no Google Docs ainda estão em andamento (❌)
+Definição dos papéis e a distribuição das tarefas foram concluídas (✅)
+Execução completa das atividades pela equipe ainda está pendente (❌)
+
+Front-end utiliza HTML e linguagem C, garantindo uma interface dinâmica e organizada.
+Para o armazenamento dos dados, o sistema utiliza o banco de dados MySQL, oferecendo estrutura e segurança para as informações do sistema.
+
+Exemplos de testes feitos:
+Foram realizados testes de navegação, cadastro e validação das principais funções do sistema.
+
+Regristos de issues:
+Erro: Página de cadastro não carregava corretamente ao enviar o formulário.
+Melhoria: Ajustar o layout da página inicial para melhor visualização em telas menores.
+Sugestão: Adicionar filtro por gênero literário na busca.
+
+https://docs.google.com/document/d/1iopc7CWiOQ8d49PBdYg8kUcPriXCdMC9dghT5GybDZM/edit?usp=sharing
+https://www.figma.com/make/QKX6D87KGcPL7MtyMCBfMG/Escambo-Liter%C3%A1rio-Prototipagem?node-id=0-1&t=k11bbtQsZMWd6LzY-1
+https://trello.com/invite/b/691615178d67fd84c42c46e5/ATTId91e9473e5623ace76c5633df8efdac91F97C4EF/senai-xit-projetos
